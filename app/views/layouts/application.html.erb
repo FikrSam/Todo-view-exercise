@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Todo App</title>
+    <%= csrf_meta_tags %>
+    <%= stylesheet_link_tag 'application', media: 'all' %>
+
+  </head>
+  <body>
+    <header>
+      <h1>Todo Application</h1>
+      <p>Visit count: <%= @visit_count || 0 %></p>
+      <p><%= @greeting || "" %></p>
+    </header>
+
+    <main>
+      <%= yield %>
+    </main>
+
+    <footer>
+      <% if @last_visited.present? %>
+        <p>Last visited: <%= time_ago_in_words(@last_visited) %> ago</p>
+      <% end %>
+
+      <% if @page_visit_count.present? %>
+        <p>You have visited this page <%= @page_visit_count %> times.</p>
+      <% end %>
+    </footer>
+  </body>
+</html>
