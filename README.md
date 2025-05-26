@@ -26,13 +26,13 @@ Run tests with:
 
 ```bash
 bundle exec rspec
-
+```
 
 ## Testing
 
-    Visit tracking and greetings rely on Rails sessions.
+Visit tracking and greetings rely on Rails sessions.
 
-    CSS styles are located in app/assets/stylesheets/application.css.
+CSS styles are located in app/assets/stylesheets/application.css.
 
-    Make sure your browser accepts cookies for session tracking.
-```
+Make sure your browser accepts cookies for session tracking.
+
