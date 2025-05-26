@@ -86,3 +86,11 @@ input[type="submit"]:active {
   color: #000000;
   background-color: #d2d2d2;
 }
+
+input{
+  border-radius: 20px;
+  border: solid;
+  border-width: 1px;
+  padding: 5px;
+  margin-top: 5px;
+}
