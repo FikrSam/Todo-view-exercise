@@ -14,7 +14,7 @@ A basic Ruby on Rails Todo app with enhanced user visit tracking and time-based 
 
 ## Setup
 
-1. Clone the repository.
+1. Clone the repository to your PC.
 2. Run `bundle install` to install dependencies.
 3. Run `rails db:create db:migrate` to set up the database.
 4. Start the server with `rails server`.
